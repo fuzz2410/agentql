@@ -20,7 +20,7 @@
   "dependencies": {
     "agentql": "latest",
     "openai": "^4.70.1",
-    "playwright": "^1.48.2",
+    "playwright": "^1.57.0",
     "playwright-dompath": "^0.0.7"
   }
 }
